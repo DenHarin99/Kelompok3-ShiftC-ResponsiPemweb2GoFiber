@@ -6,7 +6,7 @@ Backend: Go Fiber v3 + GORM + JWT. Frontend: HTML/CSS/JavaScript biasa.
 ## Anggota dan Job Desk
 | Nama | NIM | Job desk | Endpoint / halaman |
 |------|-----|----------|--------------------|
-| Refan Nur Chandra | H1H0240xx | Autentikasi, middleware, deployment | `/api/auth/*`, halaman login & registrasi |
+| Refan Nur Chandra | H1H0240xx | Autentikasi, middleware | `/api/auth/*`, halaman login & registrasi |
 | Anggota 2 | H1H0240xx | CRUD Kategori | `/api/kategori`, halaman Kategori |
 | Anggota 3 | H1H0240xx | CRUD Barang (Preload, pagination, search) | `/api/barang`, halaman Barang |
 | Aditia Wahyu Nugraha | H1H024014 | CRUD Peminjaman (transaksi stok), integrasi frontend | `/api/peminjaman`, halaman Peminjaman |
