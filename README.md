@@ -28,7 +28,7 @@ https://cc3.athafa.cloud/
 ## Akun Uji (demo)
 | Role | Email | Password |
 |------|-------|----------|
-| admin | admin@lab.local | (isi) |
+| admin | admin@example.com | admin123 |
 | user | (daftar lewat halaman registrasi) | |
 
 ## Dokumentasi API
