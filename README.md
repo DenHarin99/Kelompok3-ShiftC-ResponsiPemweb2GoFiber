@@ -8,7 +8,7 @@ Backend: Go Fiber v3 + GORM + JWT. Frontend: HTML/CSS/JavaScript biasa.
 |------|-----|----------|--------------------|
 | Refan Nur Chandra | H1H0240xx | Autentikasi, middleware | `/api/auth/*`, halaman login & registrasi |
 | Javier Anthonio Justiansah | H1H024026 | CRUD Kategori | `/api/kategori`, halaman Kategori |
-| Anggota 3 | H1H0240xx | CRUD Barang (Preload, pagination, search) | `/api/barang`, halaman Barang |
+| David Ananta Nugraha | H1H024025 | CRUD Barang (Preload, pagination, search) | `/api/barang`, halaman Barang |
 | Aditia Wahyu Nugraha | H1H024014 | CRUD Peminjaman (transaksi stok), integrasi frontend | `/api/peminjaman`, halaman Peminjaman |
 
 ## Teknologi
