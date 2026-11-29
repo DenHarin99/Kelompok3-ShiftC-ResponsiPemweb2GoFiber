@@ -46,5 +46,5 @@ https://cc3.athafa.cloud/
 | POST | /api/peminjaman | Pinjam barang (stok berkurang) | Ya | semua |
 | PUT/DELETE | /api/peminjaman/:id | Ubah status / hapus | Ya | admin |
 
-## Video[
+## Video
 https://drive.google.com/drive/folders/19l-uDtx2Tn20yRjB-vVPKx7cda8FSDNG
