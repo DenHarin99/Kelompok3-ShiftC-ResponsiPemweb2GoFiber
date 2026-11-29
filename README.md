@@ -24,9 +24,7 @@ cd web && python3 -m http.server 5500
 ```
 
 ## URL Deployment
-- Frontend: https://...
-- Backend: https://...
-
+https://cc3.athafa.cloud/
 ## Akun Uji (demo)
 | Role | Email | Password |
 |------|-------|----------|
